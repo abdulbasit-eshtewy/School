@@ -8,23 +8,30 @@
 <h1>Counter</h1>
 
 <p role="status">Current count: @currentCount</p>
+<input type="number" name="id" @bind="@ID_to_Edit" placeholder="enter id" />
 
-<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+<button class="btn btn-primary" @onclick="AddCity">Add City</button>
+<button class="btn btn-primary" @onclick="EditCity">Edit City</button>
 
 @code {
     private int currentCount = 0;
 
-    private void IncrementCount()
+    private void AddCity()
     {
+        currentCount += 1;
         SchoolDB db = new SchoolDB();
 
+        City city = new City();
+        city.Name = "Zliten From Blazor";
+        db.Cities.Add(city);
+        db.SaveChanges();
 
-        var c = db.Cities.FirstOrDefault();
-        if (c != null)
-        {
-            c.Name = "Updated from Blazor ";
-            db.SaveChanges();
-        }
+        // var c = db.Cities.FirstOrDefault();
+        // if (c != null)
+        // {
+        //     c.Name = "Updated from Blazor ";
+        //     db.SaveChanges();
+        // }
         // City city = new City();
         // city.Name = "Zliten From Blazor";
         // city.Name2 = "Zliten";
@@ -36,5 +43,17 @@
         // s.FullName = "111";
 
 
+    }
+    private int ID_to_Edit;
+    private void EditCity()
+    {
+        currentCount += 1;
+        SchoolDB db = new SchoolDB();
+        var c = db.Cities.Find(ID_to_Edit);
+        if (c != null)
+        {
+            c.Name = "Updated from Blazor ";
+            db.SaveChanges();
+        }
     }
 }

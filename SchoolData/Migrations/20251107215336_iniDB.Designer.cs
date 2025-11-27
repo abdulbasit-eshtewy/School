@@ -12,7 +12,7 @@ using SchoolData.DataDB;
 namespace SchoolData.Migrations
 {
     [DbContext(typeof(SchoolDB))]
-    [Migration("20251101091424_iniDB")]
+    [Migration("20251107215336_iniDB")]
     partial class iniDB
     {
         /// <inheritdoc />

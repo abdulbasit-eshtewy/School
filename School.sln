@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36623.8 d17.14
+VisualStudioVersion = 17.14.36623.8
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolCore", "SchoolCore\SchoolCore.csproj", "{627829A6-40F4-473A-B01C-0B2B706A787C}"
 EndProject
@@ -12,8 +12,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFormsAppUI", "WinFormsAppUI\WinFormsAppUI.csproj", "{45C46C50-2177-49F0-8ED2-1F82D9C4089E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfAppUI", "WpfAppUI\WpfAppUI.csproj", "{8044F67B-835A-49EA-A774-EAA0560E0947}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiAppUI", "MauiAppUI\MauiAppUI.csproj", "{682D0A21-4F00-4883-9B01-EB7F029B65C0}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -41,10 +39,6 @@ Global
 		{8044F67B-835A-49EA-A774-EAA0560E0947}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8044F67B-835A-49EA-A774-EAA0560E0947}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8044F67B-835A-49EA-A774-EAA0560E0947}.Release|Any CPU.Build.0 = Release|Any CPU
-		{682D0A21-4F00-4883-9B01-EB7F029B65C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{682D0A21-4F00-4883-9B01-EB7F029B65C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{682D0A21-4F00-4883-9B01-EB7F029B65C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{682D0A21-4F00-4883-9B01-EB7F029B65C0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
